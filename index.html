@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Village Spa | Swedish &amp; Full Body Massage in Turlock, CA</title>
+<meta name="description" content="Village Spa, 1175 Geer Rd Ste D, Turlock, CA 95380. Swedish and full body massage from $40. Call 209-960-8007. Open 9:00 AM to 9:30 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1626;--night2:#1a2539;--pearl:#ebe8e2;--paper:#f8f7f4;--gold:#c9ae7e;--mist:#9aa6bb;--ink:#1c2333;
+--serif:'Marcellus',Georgia,serif;--sans:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:300 17px/1.7 var(--sans);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);margin-bottom:18px}
+h3{font-size:clamp(1.6rem,2.6vw,2.1rem);margin-bottom:10px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:clamp(72px,10vw,140px) 0;position:relative}
+.dark{background:var(--night);color:var(--pearl)}
+.lead{max-width:60ch;opacity:.85}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border:1px solid var(--gold);background:var(--gold);color:var(--night);font:500 1rem var(--sans);text-decoration:none;cursor:pointer;border-radius:2px;transition:background .3s,color .3s}
+.btn:hover{background:#dfc99f}
+.btn.ghost{background:transparent;color:inherit}
+.btn.ghost:hover{background:var(--gold);color:var(--night)}
+
+header{position:fixed;inset:0 0 auto;z-index:20;color:var(--pearl);transition:background .4s}
+header.solid,header.open{background:rgba(14,22,38,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:1.55rem var(--serif);text-decoration:none}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-weight:400;font-size:.97rem}
+nav a:hover{color:var(--gold)}
+#menu{display:none;background:none;border:1px solid rgba(235,232,226,.5);color:inherit;padding:8px 14px;font:400 .95rem var(--sans);border-radius:2px}
+
+.hero{height:100vh;height:100svh;min-height:600px;overflow:hidden;padding:0;background:var(--night);color:#fff;display:flex;align-items:flex-end}
+.slides{position:absolute;inset:-8% 0;will-change:transform}
+.slides img,.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s,transform 7s}
+.slides img.on{opacity:1;transform:scale(1.07)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,24,.82),rgba(8,12,24,.2) 75%),linear-gradient(0deg,rgba(8,12,24,.75),transparent 55%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(48px,10vh,110px);will-change:transform}
+.hero h1{font-size:clamp(3.6rem,12vw,9.5rem);line-height:.98;margin-bottom:22px}
+.hero p{font-size:clamp(1.1rem,2vw,1.4rem);max-width:34ch;margin-bottom:30px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.strip{background:var(--night2);color:var(--pearl);padding:22px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-weight:400}
+.strip a{text-decoration:none}
+
+.about .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,90px);align-items:center}
+.photos{position:relative;padding-bottom:22%}
+.photos figure{overflow:hidden;background:var(--pearl);will-change:transform}
+.photos figure:first-child{width:82%;aspect-ratio:4/3;border-radius:200px 200px 3px 3px;margin-left:auto}
+.photos figure:last-child{position:absolute;left:0;bottom:0;width:62%;aspect-ratio:4/3;border:8px solid var(--paper);box-shadow:0 30px 60px -30px rgba(14,22,38,.55)}
+.photos img{width:100%;height:100%;object-fit:cover}
+.about ul{list-style:none;margin-top:30px}
+.about li{border-top:1px solid #d8d4cb;padding:16px 0}
+.about li b{font:1.25rem var(--serif);display:block}
+
+.service{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:72px}
+.service:nth-of-type(even) .car{order:2}
+.car{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;overflow:hidden;background:var(--night2);border-radius:3px}
+.car img{transition:opacity .8s}
+.car img.on{opacity:1}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;z-index:2}
+.dots button{width:36px;height:32px;background:none;border:0;cursor:pointer}
+.dots button::after{content:"";display:block;height:3px;background:rgba(255,255,255,.45)}
+.dots button.on::after{background:#fff}
+.price{list-style:none;margin:28px 0 14px}
+.price li{display:flex;align-items:baseline;gap:14px;padding:13px 0;font-size:1.1rem}
+.price i{flex:1;border-bottom:1px dotted rgba(235,232,226,.4)}
+.price b{font:400 1.7rem var(--serif);color:var(--gold)}
+.extra{color:var(--mist);margin-bottom:26px}
+
+.marq{overflow:hidden;margin-top:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:slide 45s linear infinite}
+.marq.rev .track{animation-direction:reverse}
+.marq:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.card{width:min(330px,78vw);margin-right:22px;flex:none;background:#fff;border:1px solid #e4e0d8;border-radius:14px;padding:26px}
+.card b{display:block;font:1.35rem var(--serif);margin-bottom:6px}
+.card small{display:block;margin-top:10px;color:#6a7183;font-size:.9rem}
+
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid #d8d4cb}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font:1.3rem var(--serif);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:18px;font-size:1.8rem;color:var(--gold)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 22px;max-width:65ch}
+
+.contact{background:var(--pearl)}
+.contact .wrap{display:grid;grid-template-columns:2fr 3fr;gap:40px}
+.contact dt{font:1.2rem var(--serif);margin-top:22px}
+.tel{font:clamp(2rem,4vw,2.8rem) var(--serif);text-decoration:none;white-space:nowrap}
+iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:3px}
+footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align:center;font-size:.92rem}
+.dock{display:none}
+
+.fade{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s}
+.fade.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+ #menu{display:block}
+ nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--night);padding:8px 20px 20px}
+ nav a{width:100%;padding:12px 0}
+ header.open nav{display:flex}
+ .about .wrap,.service,.contact .wrap{grid-template-columns:1fr}
+ .service:nth-of-type(even) .car{order:0}
+ .car{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:15;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(14,22,38,.95);color:var(--pearl)}
+ .dock .btn{min-height:46px;padding:0}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .fade{opacity:1;transform:none;transition:none}
+ .track{animation:none}.marq{overflow-x:auto}
+ .slides img{transition:none;transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+ <div class="wrap bar">
+  <a class="logo" href="#home">Village Spa</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+   <a href="#about">About</a><a href="#services">Services</a><a href="#guests">Guests</a>
+   <a href="#faq">FAQs</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="slides" id="hero-slides" aria-hidden="true"></div>
+ <div class="wrap">
+  <h1>Village Spa</h1>
+  <p>A quiet room, skilled hands and an hour that belongs only to you. Massage in Turlock, California.</p>
+  <div class="actions">
+   <a class="btn" href="tel:+12099608007">Book Now</a>
+   <a class="btn ghost" href="#services">View prices</a>
+  </div>
+ </div>
+</section>
+
+<div class="strip"><div class="wrap">
+ <span>1175 Geer Rd, Ste D, Turlock</span><span>Hours 9:00 AM to 9:30 PM</span><a href="tel:+12099608007">209-960-8007</a>
+</div></div>
+
+<section class="about" id="about">
+ <div class="wrap">
+  <div class="photos">
+   <figure data-speed="0.05"><img src="https://img.dingliuads.com/file/1798355362506_8b0658ae8e32de334b85ae3e92ead5d4.png" alt="Village Spa in Turlock" referrerpolicy="no-referrer"></figure>
+   <figure data-speed="-0.09"><img src="https://img.dingliuads.com/file/1798355374141_lQLPJxNgO4t2vjnNBC7NBZGwz4i5GJ7w3K8K_xm64IlTAA_1425_1070.png" alt="Inside Village Spa" referrerpolicy="no-referrer"></figure>
+  </div>
+  <div class="fade">
+   <h2>Leave the day at the door</h2>
+   <p class="lead">Village Spa is a neighborhood retreat on Geer Road, made for people who carry their week in their neck, back and legs. We keep things simple: a calm space and unhurried massage at clear prices.</p>
+   <ul>
+    <li><b>Clean</b>A fresh, tidy room ready for every guest.</li>
+    <li><b>Private</b>Your session is your own, at your own comfort level.</li>
+    <li><b>Quiet</b>Soft light and low noise, so your body can settle.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="services">
+ <div class="wrap">
+  <h2>Services and prices</h2>
+  <p class="lead">Choose your style, then choose your time. Add CBD oil or hot stones to either massage for $10 each.</p>
+
+  <article class="service fade">
+   <div class="car" data-imgs="4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601 21/8f/4c/218f4cd988ca278667bd28ff54a577ff f6/33/48/f6334826491861572c8e532a6a099cdc" data-alt="Swedish massage"></div>
+   <div>
+    <h3>Swedish massage</h3>
+    <p>Stress keeping your shoulders up by your ears? Long, flowing strokes and gentle kneading help loosen everyday tension, encourage circulation and quiet a busy mind.</p>
+    <p class="extra" style="margin:14px 0 0">Good for first-time guests, poor sleepers and anyone who wants to unwind.</p>
+    <ul class="price"><li>30 minutes<i></i><b>$40</b></li><li>60 minutes<i></i><b>$60</b></li><li>90 minutes<i></i><b>$100</b></li></ul>
+    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10</p>
+    <a class="btn" href="tel:+12099608007">Call to book</a>
+   </div>
+  </article>
+
+  <article class="service fade">
+   <div class="car" data-imgs="1200x:dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e 86/47/ef/8647ef5b51553a8e57ca32e6b2ec74f0 97/dc/96/97dc9699bc6c850ecd8776eaee3b7898 e6/0b/e7/e60be71086090d2d3f2737b2291242a9" data-alt="Full body massage"></div>
+   <div>
+    <h3>Full body massage</h3>
+    <p>Sore from long hours at a desk, behind the wheel or on your feet? A head-to-toe session works through the back, neck, arms and legs to ease stiffness and leave you feeling lighter.</p>
+    <p class="extra" style="margin:14px 0 0">Good for office workers, drivers, active people and all-day standers.</p>
+    <ul class="price"><li>30 minutes<i></i><b>$40</b></li><li>60 minutes<i></i><b>$60</b></li><li>90 minutes<i></i><b>$100</b></li></ul>
+    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10</p>
+    <a class="btn" href="tel:+12099608007">Call to book</a>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section id="guests">
+ <div class="wrap fade">
+  <h2 id="g-title">Your visit, at a glance</h2>
+  <p class="lead" id="g-lead">Been in already? We would love to hear how it went.</p>
+  <div class="actions" style="margin-top:22px">
+   <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Village+Spa+1175+Geer+Rd+Turlock+CA+95380">Find us on Google</a>
+   <a class="btn ghost" target="_blank" rel="noopener" href="https://www.yelp.com/search?find_desc=Village+Spa&find_loc=Turlock%2C+CA">Search on Yelp</a>
+  </div>
+ </div>
+ <div class="marq" id="row1" style="margin-top:44px"><div class="track"></div></div>
+ <div class="marq rev" id="row2"><div class="track"></div></div>
+</section>
+
+<section class="faq" id="faq">
+ <div class="wrap fade">
+  <h2>Before you come</h2>
+  <details><summary>How early should I arrive?</summary><p>We suggest arriving about 10 minutes early, so you can settle in and tell us where you need attention without cutting into your session.</p></details>
+  <details><summary>Can I get a massage if I have an injury?</summary><p>Please tell us before you book. For a recent injury, surgery, blood clots, pregnancy or any medical condition, check with your doctor first. Massage is not a substitute for medical care.</p></details>
+  <details><summary>What is your cancellation policy?</summary><p>If your plans change, please call 209-960-8007 as early as you can. Ask us about the current policy when you book.</p></details>
+  <details><summary>Is there parking available?</summary><p>We are at 1175 Geer Rd, Suite D. Call us before your visit and we will tell you the easiest place to park.</p></details>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="fade">
+   <h2>Visit us</h2>
+   <a class="tel" href="tel:+12099608007">209-960-8007</a>
+   <dl>
+    <dt>Address</dt><dd>1175 Geer Rd, Ste D<br>Turlock, CA 95380</dd>
+    <dt>Business hours</dt><dd>9:00 AM to 9:30 PM</dd>
+   </dl>
+   <p style="margin-top:28px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=1175+Geer+Rd+Ste+D+Turlock+CA+95380">Get directions</a></p>
+  </div>
+  <iframe title="Map to Village Spa" loading="lazy" src="https://www.google.com/maps?q=1175+Geer+Rd+Ste+D,+Turlock,+CA+95380&output=embed"></iframe>
+ </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Village Spa, 1175 Geer Rd, Ste D, Turlock, CA 95380</footer>
+<div class="dock"><a class="btn ghost" href="#services">Prices</a><a class="btn" href="tel:+12099608007">Call to book</a></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pin=k=>{const big=k.startsWith('1200x:');return `https://i.pinimg.com/${big?'1200x':'736x'}/${k.replace('1200x:','')}.jpg`};
+function image(src,alt){const i=new Image();i.referrerPolicy='no-referrer';i.alt=alt;i.src=src;i.onerror=()=>i.style.visibility='hidden';return i}
+
+/* slideshows */
+function slideshow(box,srcs,alt,dots,ms){
+  const imgs=srcs.map(s=>box.appendChild(image(s,alt)));let n=0,timer;
+  const bar=dots&&box.appendChild(Object.assign(document.createElement('div'),{className:'dots'}));
+  const show=k=>{n=k;imgs.forEach((e,j)=>e.classList.toggle('on',j===k));if(bar)[...bar.children].forEach((e,j)=>e.classList.toggle('on',j===k))};
+  const play=()=>{clearInterval(timer);if(!calm)timer=setInterval(()=>show((n+1)%imgs.length),ms)};
+  if(bar)srcs.forEach((_,j)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`${alt} photo ${j+1}`);b.onclick=()=>{show(j);play()};bar.appendChild(b)});
+  show(0);play();
+}
+slideshow($('#hero-slides'),['1200x:dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e','c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601','e6/0b/e7/e60be71086090d2d3f2737b2291242a9'].map(pin),'',false,6000);
+$$('.car').forEach(c=>slideshow(c,c.dataset.imgs.split(' ').map(pin),c.dataset.alt,true,4200));
+
+/* Put real guest reviews here, copied with permission from Google or Yelp:
+   {text:"...", name:"...", source:"Google"}
+   Once the list has entries, they replace the visit cards below. */
+const REVIEWS=[];
+const facts=[
+ ['Swedish massage','30, 60 or 90 minutes, from $40.'],['Full body massage','30, 60 or 90 minutes, from $40.'],
+ ['Hot stones','Add warmth to any session for $10.'],['CBD oil','Add it to any session for $10.'],
+ ['Long hours','Open from 9:00 AM until 9:30 PM.'],['On Geer Road','1175 Geer Rd, Suite D, Turlock.'],
+ ['Arrive early','Ten minutes gives you time to settle in.'],['Speak up','Tell us if you want lighter or firmer pressure.'],
+ ['After your massage','Drink some water and take it slow.'],['Questions','Call us at 209-960-8007.']];
+const list=REVIEWS.length?REVIEWS.map(r=>[null,r.text,`${r.name}, ${r.source}`]):facts;
+if(REVIEWS.length){$('#g-title').textContent='What our guests say';$('#g-lead').textContent='Shared by our guests.'}
+function fill(row,items){
+  const track=$(row+' .track');if(!items.length)return;
+  let set=[...items];while(set.length<6)set=set.concat(items);
+  [0,1].forEach(copy=>set.forEach(([title,text,by])=>{
+    const d=document.createElement('div');d.className='card';if(copy)d.setAttribute('aria-hidden','true');
+    [['b',title],['span',text],['small',by]].forEach(([tag,v])=>{if(v)d.appendChild(document.createElement(tag)).textContent=v});
+    track.appendChild(d)}));
+}
+fill('#row1',list.filter((_,i)=>i%2===0));fill('#row2',list.filter((_,i)=>i%2===1));
+
+/* menu, header, parallax, fades */
+const head=$('header'),menu=$('#menu');
+const setMenu=o=>{head.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!head.classList.contains('open'));
+$$('nav a,.logo').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+let tick=false;
+function scroll(){
+  tick=false;const y=scrollY;head.classList.toggle('solid',y>40);
+  if(calm)return;
+  if(y<innerHeight*1.2){
+    $('#hero-slides').style.transform=`translate3d(0,${Math.min(y*.3,innerHeight*.08)}px,0)`;
+    $('.hero .wrap').style.transform=`translate3d(0,${y*-.12}px,0)`;
+    $('.hero .wrap').style.opacity=Math.max(0,1-y/(innerHeight*.85));
+  }
+  const scale=innerWidth<900?.4:1;
+  $$('[data-speed]').forEach(el=>{const r=el.parentElement.getBoundingClientRect();el.style.transform=`translate3d(0,${(r.top+r.height/2-innerHeight/2)*el.dataset.speed*scale}px,0)`});
+}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(scroll)}},{passive:true});
+scroll();
+if('IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting||e.boundingClientRect.top<0)),{threshold:.08});
+  $$('.fade').forEach(e=>io.observe(e));
+}else $$('.fade').forEach(e=>e.classList.add('in'));
+$('#year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
