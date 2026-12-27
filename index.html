@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Village Spa | Swedish &amp; Full Body Massage in Turlock, CA</title>
-<meta name="description" content="Village Spa, 1175 Geer Rd Ste D, Turlock, CA 95380. Swedish and full body massage from $40. Call 209-960-8007. Open 9:00 AM to 9:30 PM.">
+<title>Ocean Day Spa | Swedish &amp; Full Body Massage in Turlock, CA</title>
+<meta name="description" content="Ocean Day Spa, 1175 Geer Rd Ste D, Turlock, CA 95380. Swedish and full body massage from $40. Call 209-960-8007. Open 9:00 AM to 9:30 PM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -124,16 +124,39 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
  .track{animation:none}.marq{overflow-x:auto}
  .slides img{transition:none;transform:none!important}
 }
+
+#guide{background:var(--pearl)}
+.guideGrid,.visitGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,7vw,110px);align-items:center}
+.lengths{margin-top:32px}.lengths div{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:20px;border-top:1px solid #c9c6bc;padding:22px 0}
+.lengths dt{font:1.8rem var(--serif);position:relative;display:grid;place-items:center;width:76px;height:76px;border:1px solid #c7bda8;border-radius:50%}
+.lengths dt:before{content:'';position:absolute;inset:-2px;background:conic-gradient(#896a35 var(--arc),transparent 0);border-radius:50%;mask:radial-gradient(circle,transparent 63%,black 64%);-webkit-mask:radial-gradient(circle,transparent 63%,black 64%)}
+.lengths b,.choice b{display:block;font:1.25rem var(--serif);margin-bottom:5px}
+.estimate{padding:clamp(20px,3.6vw,56px);background:var(--night2);box-shadow:0 22px 42px -26px #0e162699;min-width:0}
+.estimate fieldset{border:0;min-width:0;margin:22px 0}.estimate legend{margin-bottom:10px}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.times label{position:relative}.times input{position:absolute;opacity:0}
+.times span{display:block;text-align:center;padding:10px 0;border:1px solid #697181;cursor:pointer;font-size:15px}.times b{display:block;font:1.4rem var(--serif)}.times input:checked+span{background:var(--pearl);color:var(--night)}.times input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.choice{display:grid;grid-template-columns:auto 1fr auto;gap:12px;cursor:pointer;border-top:1px solid #ffffff38;padding:18px 0}.choice input{width:19px;height:19px;margin-top:4px;accent-color:var(--gold)}.choice small{display:block;font-size:.93rem;color:#c9d1e0}.choice strong{color:var(--gold);font-weight:500}
+.total{border-top:1px solid #ffffff38;display:flex;align-items:center;justify-content:space-between;padding:16px 0}.total output{font:2.5rem var(--serif);color:var(--gold)}.estimate .btn{width:100%;padding:0 8px}
+#guests{padding-bottom:60px}.visitGrid{align-items:start}.steps h3{font-size:1.52rem}.steps p+p{margin-top:8px}.steps p:not(:last-child){border-bottom:1px solid #d8d4cb;padding-bottom:24px;margin-bottom:24px}.visitGrid .lead{margin-bottom:24px}
+#faq{padding-top:60px}.pauseRow{display:block;margin:20px auto 0;border:none;background:none;font:inherit;text-decoration:underline;cursor:pointer;color:inherit;padding:8px 18px}.paused .track{animation-play-state:paused}
+@media(max-width:900px){.guideGrid,.visitGrid{grid-template-columns:1fr}.lengths div{grid-template-columns:62px 1fr;gap:16px}.lengths dt{width:60px;height:60px;font-size:1.45rem}.estimate{max-width:600px;width:100%;margin:auto}}
+@media(max-width:600px){.hero .wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom))}.hero .btn{padding:0 18px}.choice{gap:8px}}
+@media(prefers-reduced-motion:reduce){.pauseRow{display:none}}
+.hero h1{font-size:clamp(2.4rem,10.6vw,9.5rem);letter-spacing:-.045em}
+.hero{background:radial-gradient(ellipse at 75% 28%,#415870,#0e1626 75%)}
+.tides{position:absolute;top:10%;width:100%;height:50%;color:#ebd6aa;opacity:.45;pointer-events:none}
+.slides{z-index:1}.hero::after{z-index:1}.hero .wrap{z-index:2}
+@media(max-width:600px){.hero .actions{gap:8px}.hero .btn{padding:0 12px;font-size:.92rem}.logo{font-size:1.35rem}.estimate .btn{font-size:.92rem}}
 </style>
 </head>
 <body>
 
 <header id="top">
  <div class="wrap bar">
-  <a class="logo" href="#home">Village Spa</a>
+  <a class="logo" href="#home">Ocean Day Spa</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
-   <a href="#about">About</a><a href="#services">Services</a><a href="#guests">Guests</a>
+   <a href="#about">About</a><a href="#services">Services</a><a href="#guide">Time &amp; add-ons</a><a href="#guests">First visit</a>
    <a href="#faq">FAQs</a><a href="#contact">Contact</a>
   </nav>
  </div>
@@ -141,13 +164,14 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
 
 <main>
 <section class="hero" id="home">
+ <svg class="tides" aria-hidden="true" viewBox="0 0 1440 460" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width=".9"><path d="M-20 235 C340 420 540 20 830 180 S1160 400 1470 55"/><path d="M-20 239 C340 410 540 35 830 185 S1160 386 1470 65"/><path d="M-20 243 C340 400 540 50 830 190 S1160 372 1470 75"/><path d="M-20 247 C340 390 540 65 830 195 S1160 358 1470 85"/><path d="M-20 251 C340 380 540 80 830 200 S1160 344 1470 95"/><path d="M-20 255 C340 370 540 95 830 205 S1160 330 1470 105"/><path d="M-20 259 C340 360 540 110 830 210 S1160 316 1470 115"/><path d="M-20 263 C340 350 540 125 830 215 S1160 302 1470 125"/><path d="M-20 267 C340 340 540 140 830 220 S1160 288 1470 135"/><path d="M-20 271 C340 330 540 155 830 225 S1160 274 1470 145"/><path d="M-20 275 C340 320 540 170 830 230 S1160 260 1470 155"/><path d="M-20 279 C340 310 540 185 830 235 S1160 246 1470 165"/><path d="M-20 283 C340 300 540 200 830 240 S1160 232 1470 175"/><path d="M-20 287 C340 290 540 215 830 245 S1160 218 1470 185"/><path d="M-20 291 C340 280 540 230 830 250 S1160 204 1470 195"/><path d="M-20 295 C340 270 540 245 830 255 S1160 190 1470 205"/><path d="M-20 299 C340 260 540 260 830 260 S1160 176 1470 215"/><path d="M-20 303 C340 250 540 275 830 265 S1160 162 1470 225"/><path d="M-20 307 C340 240 540 290 830 270 S1160 148 1470 235"/><path d="M-20 311 C340 230 540 305 830 275 S1160 134 1470 245"/></svg>
  <div class="slides" id="hero-slides" aria-hidden="true"></div>
  <div class="wrap">
-  <h1>Village Spa</h1>
-  <p>A quiet room, skilled hands and an hour that belongs only to you. Massage in Turlock, California.</p>
+  <h1>Ocean Day Spa</h1>
+  <p>Swedish and full body massage in Turlock, California. Take 30, 60 or 90 minutes for yourself.</p>
   <div class="actions">
-   <a class="btn" href="tel:+12099608007">Book Now</a>
-   <a class="btn ghost" href="#services">View prices</a>
+   <a class="btn" href="tel:+12099608007">Call to book</a>
+   <a class="btn ghost" href="#services">Services &amp; prices</a>
   </div>
  </div>
 </section>
@@ -159,12 +183,12 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
 <section class="about" id="about">
  <div class="wrap">
   <div class="photos">
-   <figure data-speed="0.05"><img src="https://img.dingliuads.com/file/1798355362506_8b0658ae8e32de334b85ae3e92ead5d4.png" alt="Village Spa in Turlock" referrerpolicy="no-referrer"></figure>
-   <figure data-speed="-0.09"><img src="https://img.dingliuads.com/file/1798355374141_lQLPJxNgO4t2vjnNBC7NBZGwz4i5GJ7w3K8K_xm64IlTAA_1425_1070.png" alt="Inside Village Spa" referrerpolicy="no-referrer"></figure>
+   <figure data-speed="0.05"><img src="https://img.dingliuads.com/file/1798355362506_8b0658ae8e32de334b85ae3e92ead5d4.png" alt="Ocean Day Spa in Turlock" referrerpolicy="no-referrer"></figure>
+   <figure data-speed="-0.09"><img src="https://img.dingliuads.com/file/1798355374141_lQLPJxNgO4t2vjnNBC7NBZGwz4i5GJ7w3K8K_xm64IlTAA_1425_1070.png" alt="Inside Ocean Day Spa" referrerpolicy="no-referrer"></figure>
   </div>
   <div class="fade">
    <h2>Leave the day at the door</h2>
-   <p class="lead">Village Spa is a neighborhood retreat on Geer Road, made for people who carry their week in their neck, back and legs. We keep things simple: a calm space and unhurried massage at clear prices.</p>
+   <p class="lead">Ocean Day Spa is a neighborhood retreat on Geer Road, made for people who carry their week in their neck, back and legs. We keep things simple: a calm space and unhurried massage at clear prices.</p>
    <ul>
     <li><b>Clean</b>A fresh, tidy room ready for every guest.</li>
     <li><b>Private</b>Your session is your own, at your own comfort level.</li>
@@ -177,16 +201,16 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
 <section class="dark" id="services">
  <div class="wrap">
   <h2>Services and prices</h2>
-  <p class="lead">Choose your style, then choose your time. Add CBD oil or hot stones to either massage for $10 each.</p>
+  <p class="lead">If you prefer a gentle, flowing rhythm, try Swedish massage. If you want to divide your time among several areas, choose full body massage. Both have the same prices.</p>
 
   <article class="service fade">
    <div class="car" data-imgs="4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601 21/8f/4c/218f4cd988ca278667bd28ff54a577ff f6/33/48/f6334826491861572c8e532a6a099cdc" data-alt="Swedish massage"></div>
    <div>
     <h3>Swedish massage</h3>
     <p>Stress keeping your shoulders up by your ears? Long, flowing strokes and gentle kneading help loosen everyday tension, encourage circulation and quiet a busy mind.</p>
-    <p class="extra" style="margin:14px 0 0">Good for first-time guests, poor sleepers and anyone who wants to unwind.</p>
+    <p class="extra" style="margin:14px 0 0">A good first choice if you prefer lighter pressure. Tell us if you’d like us to spend more time on your shoulders.</p>
     <ul class="price"><li>30 minutes<i></i><b>$40</b></li><li>60 minutes<i></i><b>$60</b></li><li>90 minutes<i></i><b>$100</b></li></ul>
-    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10</p>
+    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10<br><a href="#guide">Compare lengths and calculate your total</a></p>
     <a class="btn" href="tel:+12099608007">Call to book</a>
    </div>
   </article>
@@ -195,32 +219,69 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
    <div class="car" data-imgs="1200x:dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e 86/47/ef/8647ef5b51553a8e57ca32e6b2ec74f0 97/dc/96/97dc9699bc6c850ecd8776eaee3b7898 e6/0b/e7/e60be71086090d2d3f2737b2291242a9" data-alt="Full body massage"></div>
    <div>
     <h3>Full body massage</h3>
-    <p>Sore from long hours at a desk, behind the wheel or on your feet? A head-to-toe session works through the back, neck, arms and legs to ease stiffness and leave you feeling lighter.</p>
-    <p class="extra" style="margin:14px 0 0">Good for office workers, drivers, active people and all-day standers.</p>
+    <p>Sore from long hours at a desk, behind the wheel or on your feet? Choose where to start, from the back and neck to the arms and legs. A longer visit leaves more time for each area.</p>
+    <p class="extra" style="margin:14px 0 0">Been on your feet all day? Let us know if you’d like extra attention on your legs and lower back.</p>
     <ul class="price"><li>30 minutes<i></i><b>$40</b></li><li>60 minutes<i></i><b>$60</b></li><li>90 minutes<i></i><b>$100</b></li></ul>
-    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10</p>
+    <p class="extra">CBD oil +$10 &nbsp; Hot stones +$10<br><a href="#guide">Compare lengths and calculate your total</a></p>
     <a class="btn" href="tel:+12099608007">Call to book</a>
    </div>
   </article>
  </div>
 </section>
 
+<section id="guide">
+ <div class="wrap guideGrid">
+  <div>
+   <h2>How much time do you need?</h2>
+   <p>Start with what you want us to focus on. These are suggestions for either massage, and you can tell us what feels right when you arrive.</p>
+   <dl class="lengths">
+    <div><dt style="--arc:33.33%">30</dt><dd><b>30 minutes for one priority</b>If your neck and shoulders feel tight after a day at the computer, a short visit lets you focus there.</dd></div>
+    <div><dt style="--arc:66.67%">60</dt><dd><b>60 minutes for a broader session</b>A good starting point if you want time for your back and legs without spending the whole session on one area.</dd></div>
+    <div><dt style="--arc:100%">90</dt><dd><b>90 minutes at a slower pace</b>Choose a longer visit if you want a full body massage with extra time for a particular area, like your shoulders.</dd></div>
+   </dl>
+  </div>
+  <form class="estimate dark" id="estimate">
+   <h3>Estimate your total</h3>
+   <p>Same rates for Swedish and full body massage.</p>
+   <fieldset><legend>Session length</legend><div class="times">
+    <label><input type="radio" name="rate" value="40"><span>30 min<b>$40</b></span></label>
+    <label><input type="radio" name="rate" value="60" checked><span>60 min<b>$60</b></span></label>
+    <label><input type="radio" name="rate" value="100"><span>90 min<b>$100</b></span></label>
+   </div></fieldset>
+   <label class="choice"><input type="checkbox" name="extra" value="10"><span><b>CBD oil</b><small>Choose CBD oil for your massage. If you have sensitive skin, ask about the ingredients first.</small></span><strong>+$10</strong></label>
+   <label class="choice"><input type="checkbox" name="extra" value="10"><span><b>Hot stones</b><small>Add gentle warmth to your session. Let us know right away if a stone feels too warm.</small></span><strong>+$10</strong></label>
+   <div class="total">Estimated total <output id="amount" aria-live="polite">$60</output></div>
+   <a class="btn" href="tel:+12099608007">Call to book · 209-960-8007</a>
+  </form>
+ </div>
+</section>
 <section id="guests">
- <div class="wrap fade">
-  <h2 id="g-title">Your visit, at a glance</h2>
-  <p class="lead" id="g-lead">Been in already? We would love to hear how it went.</p>
-  <div class="actions" style="margin-top:22px">
-   <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Village+Spa+1175+Geer+Rd+Turlock+CA+95380">Find us on Google</a>
-   <a class="btn ghost" target="_blank" rel="noopener" href="https://www.yelp.com/search?find_desc=Village+Spa&find_loc=Turlock%2C+CA">Search on Yelp</a>
+ <div class="wrap visitGrid fade">
+  <div><h2>Your first visit</h2>
+   <p class="lead">You don’t need to know the names of massage techniques. When you call, just tell us how much time you have and where you feel tense.</p>
+   <a class="btn ghost" href="#contact">Find Suite D</a>
+  </div>
+  <div class="steps">
+   <h3>When you call</h3><p>Have a day and time in mind, along with a second option if your first choice is taken. Mention any add-ons so we can confirm the price with you.</p>
+   <h3>Before you settle in</h3><p>Tell us which areas to focus on and which to avoid. If you prefer a quiet session or have a sensitivity to oils or heat, this is a good time to let us know.</p>
+   <h3>During your massage</h3><p>Pressure can feel different from one area to the next. It’s fine to ask for a lighter touch, a change of position or a pause at any time.</p>
+   <h3>When you’re ready to leave</h3><p>Take a moment to sit up before you stand. If a particular pressure or technique worked well, mention it on your next visit.</p>
   </div>
  </div>
  <div class="marq" id="row1" style="margin-top:44px"><div class="track"></div></div>
  <div class="marq rev" id="row2"><div class="track"></div></div>
+ <button class="pauseRow" type="button">Pause tips</button>
 </section>
 
 <section class="faq" id="faq">
  <div class="wrap fade">
-  <h2>Before you come</h2>
+  <h2>Common questions</h2>
+  <details><summary>Which massage should I choose for my first visit?</summary><p>Try Swedish massage for a light, flowing touch. If you’d like to work on several areas, tell us where you feel tight and ask about full body massage. Both start at $40 for 30 minutes.</p></details>
+  <details><summary>Can I add both CBD oil and hot stones?</summary><p>Yes. Each costs $10, so a 60-minute massage with both comes to $80. You can <a href="#guide">check the price for any length</a> before you call.</p></details>
+  <details><summary>What should I wear?</summary><p>Come in comfortable clothes that are easy to change in and out of. Before the session, ask us what to expect and let us know what you’re comfortable with.</p></details>
+  <details><summary>Can I request a same-day appointment?</summary><p>Call <a href="tel:+12099608007">209-960-8007</a> to check today’s openings. Tell us whether you’re looking for 30, 60 or 90 minutes so we can check for a slot that fits.</p></details>
+  <details><summary>Can I ask for different pressure on my back and legs?</summary><p>Yes. You can be specific: “A little firmer on my upper back, please, and lighter on my legs.” You can also ask us to skip an area entirely.</p></details>
+  <details><summary>What time should I call about an evening massage?</summary><p>We close at 9:30 PM. A 90-minute session would need to start by 8:00 PM, a 60-minute session by 8:30 PM and a 30-minute session by 9:00 PM. Call ahead to check the last available start time.</p></details>
   <details><summary>How early should I arrive?</summary><p>We suggest arriving about 10 minutes early, so you can settle in and tell us where you need attention without cutting into your session.</p></details>
   <details><summary>Can I get a massage if I have an injury?</summary><p>Please tell us before you book. For a recent injury, surgery, blood clots, pregnancy or any medical condition, check with your doctor first. Massage is not a substitute for medical care.</p></details>
   <details><summary>What is your cancellation policy?</summary><p>If your plans change, please call 209-960-8007 as early as you can. Ask us about the current policy when you book.</p></details>
@@ -236,15 +297,17 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
    <dl>
     <dt>Address</dt><dd>1175 Geer Rd, Ste D<br>Turlock, CA 95380</dd>
     <dt>Business hours</dt><dd>9:00 AM to 9:30 PM</dd>
+    <dt>Planning an evening visit?</dt><dd>For a full hour before closing, ask for a start time of 8:30 PM or earlier. Call to confirm availability.</dd>
    </dl>
    <p style="margin-top:28px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=1175+Geer+Rd+Ste+D+Turlock+CA+95380">Get directions</a></p>
+   <p style="margin-top:18px">Find us on: <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ocean+Day+Spa+1175+Geer+Rd+Turlock+CA+95380">Google Maps</a> or <a target="_blank" rel="noopener" href="https://www.yelp.com/search?find_desc=Ocean+Day+Spa&amp;find_loc=Turlock%2C+CA">Yelp</a></p>
   </div>
-  <iframe title="Map to Village Spa" loading="lazy" src="https://www.google.com/maps?q=1175+Geer+Rd+Ste+D,+Turlock,+CA+95380&output=embed"></iframe>
+  <iframe title="Map to Ocean Day Spa" loading="lazy" src="https://www.google.com/maps?q=1175+Geer+Rd+Ste+D,+Turlock,+CA+95380&output=embed"></iframe>
  </div>
 </section>
 </main>
 
-<footer>© <span id="year"></span> Village Spa, 1175 Geer Rd, Ste D, Turlock, CA 95380</footer>
+<footer>© <span id="year"></span> Ocean Day Spa, 1175 Geer Rd, Ste D, Turlock, CA 95380</footer>
 <div class="dock"><a class="btn ghost" href="#services">Prices</a><a class="btn" href="tel:+12099608007">Call to book</a></div>
 
 <script>
@@ -257,26 +320,31 @@ function image(src,alt){const i=new Image();i.referrerPolicy='no-referrer';i.alt
 function slideshow(box,srcs,alt,dots,ms){
   const imgs=srcs.map(s=>box.appendChild(image(s,alt)));let n=0,timer;
   const bar=dots&&box.appendChild(Object.assign(document.createElement('div'),{className:'dots'}));
-  const show=k=>{n=k;imgs.forEach((e,j)=>e.classList.toggle('on',j===k));if(bar)[...bar.children].forEach((e,j)=>e.classList.toggle('on',j===k))};
+  const show=k=>{if(imgs[k].dataset.failed){k=imgs.findIndex(item=>!item.dataset.failed);if(k<0)return}n=k;imgs.forEach((e,j)=>e.classList.toggle('on',j===k));if(bar)[...bar.children].forEach((e,j)=>e.classList.toggle('on',j===k))};
   const play=()=>{clearInterval(timer);if(!calm)timer=setInterval(()=>show((n+1)%imgs.length),ms)};
   if(bar)srcs.forEach((_,j)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`${alt} photo ${j+1}`);b.onclick=()=>{show(j);play()};bar.appendChild(b)});
+  imgs.forEach((img,j)=>{img.onerror=()=>{img.dataset.failed='yes';if(n===j)show((j+1)%imgs.length)};});
   show(0);play();
 }
 slideshow($('#hero-slides'),['1200x:dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e','c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601','e6/0b/e7/e60be71086090d2d3f2737b2291242a9'].map(pin),'',false,6000);
 $$('.car').forEach(c=>slideshow(c,c.dataset.imgs.split(' ').map(pin),c.dataset.alt,true,4200));
 
-/* Put real guest reviews here, copied with permission from Google or Yelp:
-   {text:"...", name:"...", source:"Google"}
-   Once the list has entries, they replace the visit cards below. */
-const REVIEWS=[];
-const facts=[
- ['Swedish massage','30, 60 or 90 minutes, from $40.'],['Full body massage','30, 60 or 90 minutes, from $40.'],
- ['Hot stones','Add warmth to any session for $10.'],['CBD oil','Add it to any session for $10.'],
- ['Long hours','Open from 9:00 AM until 9:30 PM.'],['On Geer Road','1175 Geer Rd, Suite D, Turlock.'],
- ['Arrive early','Ten minutes gives you time to settle in.'],['Speak up','Tell us if you want lighter or firmer pressure.'],
- ['After your massage','Drink some water and take it slow.'],['Questions','Call us at 209-960-8007.']];
-const list=REVIEWS.length?REVIEWS.map(r=>[null,r.text,`${r.name}, ${r.source}`]):facts;
-if(REVIEWS.length){$('#g-title').textContent='What our guests say';$('#g-lead').textContent='Shared by our guests.'}
+const estimate=$('#estimate');
+function updatePrice(){
+ const base=Number(estimate.querySelector('input[name=rate]:checked').value);
+ const extras=[...estimate.querySelectorAll('input[name=extra]:checked')];
+ $('#amount').value='$'+extras.reduce((sum,item)=>sum+Number(item.value),base);
+}
+estimate.onchange=updatePrice;
+addEventListener('pageshow',updatePrice);
+updatePrice();
+$('.pauseRow').onclick=function(){this.textContent=$('#guests').classList.toggle('paused')?'Resume tips':'Pause tips'};
+const list=[
+ ['At your desk','Ask for time around the neck and shoulders.'],['A short break','Choose one area for a 30-minute visit.'],
+ ['After a long drive','Mention any stiffness in your back or hips.'],['Prefer a light touch?','Ask about Swedish massage.'],
+ ['On your feet','Tell us how your calves and legs feel.'],['A slower pace','Allow 90 minutes for a longer visit.'],
+ ['Sensitive skin','Ask about the oil before your session.'],['An evening visit','Allow time for your massage before 9:30 PM.'],
+ ['Prefer quiet?','Let us know at the start of your visit.'],['A change of plans','Call us as soon as you need to reschedule.']];
 function fill(row,items){
   const track=$(row+' .track');if(!items.length)return;
   let set=[...items];while(set.length<6)set=set.concat(items);
