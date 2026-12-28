@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ocean Day Spa | Swedish &amp; Deep Tissue Massage in Turlock, CA</title>
-<meta name="description" content="Ocean Day Spa, 1175 Geer Rd Ste D, Turlock, CA 95380. Swedish massage from $40 and deep tissue massage from $50. Call 209-960-8007. Open 9:00 AM to 9:30 PM.">
+<meta name="description" content="Ocean Day Spa, 1175 Geer Rd Ste D, Turlock, CA 95380. Swedish massage from $40 and deep tissue massage from $50. Call 209-960-8007. Open 9:00 AM – 9:30 PM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -150,6 +150,16 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
 .tides{position:absolute;top:10%;width:100%;height:50%;color:#ebd6aa;opacity:.45;pointer-events:none}
 .slides{z-index:1}.hero::after{z-index:1}.hero .wrap{z-index:2}
 @media(max-width:600px){.hero .actions{gap:8px}.hero .btn{padding:0 12px;font-size:.92rem}.logo{font-size:1.35rem}.estimate .btn{font-size:.92rem}}
+
+#benefits{background:var(--night2);padding-block:clamp(58px,7vw,108px)}
+#benefits .wrap{display:grid;grid-template-columns:4fr 6fr;gap:clamp(32px,7vw,98px);align-items:start}
+#benefits h2{color:var(--pearl);max-width:10ch}
+#benefits p{color:#d0d6e0;max-width:38ch}
+#benefits ul{list-style:none}#benefits li{position:relative;padding:17px 0 17px 35px;border-top:1px solid #ffffff30;font:400 clamp(1.16rem,1.65vw,1.48rem)/1.4 var(--serif)}
+#benefits li:before{content:'';position:absolute;left:2px;top:calc(50% - 5px);width:15px;height:8px;border:1px solid var(--gold);border-radius:100% 0;transform:rotate(-16deg)}
+#benefits details{border-color:#ffffff30;border-top:1px solid #ffffff30}#benefits summary{font:400 1rem/1.5 var(--sans);color:var(--gold);padding-block:18px}#benefits summary:after{top:9px}#benefits details p{max-width:none;font-size:1rem}
+@media(max-width:1020px){nav{gap:16px}nav a{font-size:.91rem}}
+@media(max-width:800px){#benefits .wrap{grid-template-columns:1fr;gap:26px}#benefits h2,#benefits p{max-width:none}}
 </style>
 </head>
 <body>
@@ -159,7 +169,7 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
   <a class="logo" href="#home">Ocean Day Spa</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
-   <a href="#about">About</a><a href="#services">Services</a><a href="#guide">Time &amp; add-ons</a><a href="#guests">First visit</a>
+   <a href="#about">About</a><a href="#services">Services</a><a href="#benefits">Benefits</a><a href="#guide">Time &amp; add-ons</a><a href="#guests">First visit</a>
    <a href="#faq">FAQs</a><a href="#contact">Contact</a>
   </nav>
  </div>
@@ -180,7 +190,7 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
 </section>
 
 <div class="strip"><div class="wrap">
- <span>1175 Geer Rd, Ste D, Turlock</span><span>Hours 9:00 AM to 9:30 PM</span><a href="tel:+12099608007">209-960-8007</a>
+ <span>1175 Geer Rd, Ste D, Turlock</span><span>Business hours: 9:00 AM – 9:30 PM</span><a href="tel:+12099608007">209-960-8007</a>
 </div></div>
 
 <section class="about" id="about">
@@ -261,6 +271,24 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
   </form>
  </div>
 </section>
+<section id="benefits" class="dark" aria-labelledby="benefits-title">
+ <div class="wrap fade">
+  <div><h2 id="benefits-title">Massage Benefits</h2>
+   <p>Whether you’re carrying tension in your shoulders or finding it hard to wind down at night, tell us where you feel tense and what kind of pressure feels comfortable.</p>
+  </div>
+  <div>
+   <ul>
+    <li>Massage may temporarily increase blood flow near the skin.</li>
+    <li>Slow, steady strokes can help you unwind after a stressful day.</li>
+    <li>Gentle kneading may ease muscle tension and stiffness.</li>
+    <li>Focused pressure can help tight spots in your neck, shoulders or back feel more comfortable.</li>
+    <li>Feeling more relaxed at bedtime may help you sleep better.</li>
+   </ul>
+   <details><summary>Can massage help with bloating, water retention or lymphatic drainage?</summary><p>Swedish and deep tissue massage are different from manual lymphatic drainage. Neither is a proven treatment for bloating or fluid retention. If you notice new or persistent swelling, check with a healthcare professional before booking.</p></details>
+   <details><summary>Does massage boost metabolism or help the body detox?</summary><p>There’s no good evidence that massage speeds up metabolism or removes toxins. Your liver and kidneys help process and remove waste. For a massage, a better goal is to feel less tense and more at ease.</p></details>
+  </div>
+ </div>
+</section>
 <section id="guests">
  <div class="wrap visitGrid fade">
   <div><h2>Your first visit</h2>
@@ -302,7 +330,7 @@ footer{background:var(--night);color:var(--mist);padding:36px 0 110px;text-align
    <a class="tel" href="tel:+12099608007">209-960-8007</a>
    <dl>
     <dt>Address</dt><dd>1175 Geer Rd, Ste D<br>Turlock, CA 95380</dd>
-    <dt>Business hours</dt><dd>9:00 AM to 9:30 PM</dd>
+    <dt>Business hours</dt><dd>9:00 AM – 9:30 PM</dd>
     <dt>Planning an evening visit?</dt><dd>For a full hour before closing, ask for a start time of 8:30 PM or earlier. Call to confirm availability.</dd>
    </dl>
    <p style="margin-top:28px"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/xpFHm65LwtE3qUcJA">View on Google Maps</a></p>
